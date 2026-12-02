@@ -1,0 +1,13 @@
+Na linha 7 script não está linkado no index;
+
+Na linha 1 do script.js o id está em maiusculo sendo que foi recebido em minusculo;
+
+Na linha 5 em script.js foi esquecido de utilizar o "await" depois de fetch;
+
+A função json não foi executada;
+
+Na linha 13 do script.js a palavra titulo está incorreta, pois deveria ter sido escrita em ingles;
+
+Na linha 15 não foi declarado erro apos o catch;
+
+Na linha 7 não foi utilizado o "!" antes de resposta.
